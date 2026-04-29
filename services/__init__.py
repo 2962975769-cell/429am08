@@ -1,14 +1,8 @@
 # 业务逻辑层
-from .user_service import UserService
-from .health_service import HealthService
-from .analysis_service import AnalysisService
-from .report_service import ReportService
-from .auth_service import AuthService
+from .demo_service import DemoService, setup_demo, create_demo_user
 
 __all__ = [
-    'UserService',
-    'HealthService',
-    'AnalysisService',
-    'ReportService',
-    'AuthService'
+    'DemoService',
+    'setup_demo',
+    'create_demo_user'
 ]

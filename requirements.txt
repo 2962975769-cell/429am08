@@ -1,7 +1,18 @@
+# 数据库
 sqlite3
+
+# 数据处理
 pandas
 numpy
+python-dateutil
+
+# 数据可视化
 matplotlib
 seaborn
+
+# 统计分析
 scipy
-python-dateutil
+
+# 安全模块 - 密码哈希
+bcrypt
+argon2-cffi
